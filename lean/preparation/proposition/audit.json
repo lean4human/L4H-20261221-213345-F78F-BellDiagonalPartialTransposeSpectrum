@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Uniform probabilities give four quarters. An equal mixture of the first two Bell projectors gives two zeros and two halves, with unchanged trace norm.",
+      "clause": "bellDiagonalPartialTransposeSpectrum",
+      "conclusion": "The scaled orthogonal basis and diagonal action give the complete eigenvalue multiset, retaining multiplicities even when eigenvalues coincide.",
+      "definitions": "The four sign patterns divided in the density by two are normalized Bell projectors. The partial transpose exchanges the first factor's row and column indices.",
+      "dependencies": "After reordering computational indices the partial transpose has two symmetric two-by-two blocks. Their diagonal entries are half of the paired sums of probabilities and off-diagonal entries are half of the other paired differences. The sum and difference in each block gives the two desired eigenvalues.",
+      "hypotheses": "The probabilities are nonnegative and sum to one. This normalizes the matrix and lets each eigenvalue be rewritten as one half minus a single probability.",
+      "nonvacuity": "The simplex contains both uniform probabilities and a single Bell projector, and the reverse-ordered Bell sign vectors form a basis for all choices.",
+      "quantifiers": "All normalized probability quadruples are quantified, independent of which Bell weight is largest and including repeated eigenvalues.",
+      "scope_and_credit": "The sentence immediately before Equation 41 in Yang, Xu, Fei and Luo, page seven, states the four eigenvalues. The separate point records an asserted formula with its correct scope.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "6b922ff13d0e55ad18c05e11db84a06e4a4cff14a28aebfc91d50ca2b6d5a224",
+  "repository": "lean4human/L4H-20261221-213345-F78F-BellDiagonalPartialTransposeSpectrum",
+  "reviewer_operation": "site-review-ms4BQVIM8ZQtn6kk3ui2WKKB0U24jLcgNhlsGSTKj6Q",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "All normalized probability quadruples are quantified, independent of which Bell weight is largest and including repeated eigenvalues. The four sign patterns divided in the density by two are normalized Bell projectors. The partial transpose exchanges the first factor's row and column indices. The probabilities are nonnegative and sum to one. This normalizes the matrix and lets each eigenvalue be rewritten as one half minus a single probability. The scaled orthogonal basis and diagonal action give the complete eigenvalue multiset, retaining multiplicities even when eigenvalues coincide. Uniform probabilities give four quarters. An equal mixture of the first two Bell projectors gives two zeros and two halves, with unchanged trace norm.",
+  "source_digest": "3b1f4798a01bf72487dd382c6a7d7ce0e90220ad02c9ef5d2a2843f7414d8469",
+  "target_id": "proposition"
+}
