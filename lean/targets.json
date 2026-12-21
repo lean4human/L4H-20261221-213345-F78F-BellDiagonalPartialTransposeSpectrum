@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "9948dc94432f9da1eb7a516544dd179374559a08333ba921d170e4cb34845b83",
-      "source": {
-        "revision": "ff706dc7809040ba31cc3a5c560bc2f58d85d11f",
-        "path": "README.md",
-        "sha256": "3b1f4798a01bf72487dd382c6a7d7ce0e90220ad02c9ef5d2a2843f7414d8469",
-        "authors": [
-          "Xue Yang",
-          "Yun-Tong Xu",
-          "Shao-Ming Fei",
-          "Ming-Xing Luo"
-        ],
-        "locator": "Page 7, Section III, Example 4, sentence giving all eigenvalues before Equation 41",
-        "prior_credit": "Yang, Xu, Fei and Luo assert all four eigenvalues in Example 4. The independent matrix diagonalization is prepared by Codex (GPT-6) in BellPartialTransposeSolution.lean (SHA-256 d303a82c6df93ffdc12e811e3ba6f70fb75fb8f9b647a2c263063cd6a4dce525)."
-      },
       "reading": {
         "en": {
           "statement": "For every normalized nonnegative Bell probability quadruple p, the partial transpose of the Bell-diagonal state has eigenvalues 1/2 − p_i with multiplicity, for all four indices.",
@@ -38,7 +23,46 @@
           "title": "Bell 对角态偏转置的全部特征值",
           "value": "原文明确陈述的有限维命题，保留完整条件并提供独立形式化核验。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All zero probabilities and coincident eigenvalues are included.",
+        "correspondence": {
+          "conclusion": "For every normalized nonnegative Bell probability quadruple p, the partial transpose of the Bell-diagonal state has eigenvalues 1/2 − p_i with multiplicity, for all four indices.",
+          "correspondence": "Dividing the unnormalized Bell sign projectors by two gives exactly the density of normalized Bell vectors. The two Gram identities show that the columns of the basis are complete and orthogonal. The diagonal action then yields precisely the four indexed eigenvalues, including repetitions.",
+          "definitions": "The Bell coefficient matrices use the standard normalized diagonal and off-diagonal sign vectors. The density is their probability mixture. Partial transpose interchanges the first-subsystem row and column indices. A complete orthogonal basis of squared norm two is exhibited for the spectrum.",
+          "hypotheses": "The Bell coefficient matrices use the standard normalized diagonal and off-diagonal sign vectors. The density is their probability mixture. Partial transpose interchanges the first-subsystem row and column indices. A complete orthogonal basis of squared norm two is exhibited for the spectrum.",
+          "reviewer": "site-review-ms4BQVIM8ZQtn6kk3ui2WKKB0U24jLcgNhlsGSTKj6Q",
+          "scope": "Page 7, Section III, Example 4, sentence giving all eigenvalues before Equation 41",
+          "source_statement": "For every normalized nonnegative Bell probability quadruple p, the partial transpose of the Bell-diagonal state has eigenvalues 1/2 − p_i with multiplicity, for all four indices."
+        },
+        "dependencies": "Real or complex finite sums, logarithms and finite matrices in Mathlib as appropriate.",
+        "domains": "The Bell coefficient matrices use the standard normalized diagonal and off-diagonal sign vectors. The density is their probability mixture. Partial transpose interchanges the first-subsystem row and column indices. A complete orthogonal basis of squared norm two is exhibited for the spectrum.",
+        "evidence": {
+          "audit_sha256": "7b34ca40b085683708d4281dc980eea1abeef8cb91a2b5b467f8d4e8360c22d0",
+          "owner_pull_request": 1,
+          "proposal_sha256": "6b922ff13d0e55ad18c05e11db84a06e4a4cff14a28aebfc91d50ca2b6d5a224"
+        },
+        "nonvacuity": "Both the uniform probability quadruple and the distribution equally supported on two Bell projectors meet the hypotheses.",
+        "preparer": "site-publication-ff706dc7809040ba31cc3a5c560bc2f58d85d11f",
+        "reviewer": "site-review-ms4BQVIM8ZQtn6kk3ui2WKKB0U24jLcgNhlsGSTKj6Q",
+        "source_sha256": "3b1f4798a01bf72487dd382c6a7d7ce0e90220ad02c9ef5d2a2843f7414d8469",
+        "target_digest": "9948dc94432f9da1eb7a516544dd179374559a08333ba921d170e4cb34845b83"
+      },
+      "source": {
+        "authors": [
+          "Xue Yang",
+          "Yun-Tong Xu",
+          "Shao-Ming Fei",
+          "Ming-Xing Luo"
+        ],
+        "locator": "Page 7, Section III, Example 4, sentence giving all eigenvalues before Equation 41",
+        "path": "README.md",
+        "prior_credit": "Yang, Xu, Fei and Luo assert all four eigenvalues in Example 4. The independent matrix diagonalization is prepared by Codex (GPT-6) in BellPartialTransposeSolution.lean (SHA-256 d303a82c6df93ffdc12e811e3ba6f70fb75fb8f9b647a2c263063cd6a4dce525).",
+        "revision": "ff706dc7809040ba31cc3a5c560bc2f58d85d11f",
+        "sha256": "3b1f4798a01bf72487dd382c6a7d7ce0e90220ad02c9ef5d2a2843f7414d8469"
+      },
+      "state": "ready",
+      "target_digest": "9948dc94432f9da1eb7a516544dd179374559a08333ba921d170e4cb34845b83"
     }
   }
 }
